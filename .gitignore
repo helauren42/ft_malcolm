@@ -1,0 +1,4 @@
+build/
+libft/*.o
+libft/libft.a
+ft_malcolm
