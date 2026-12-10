@@ -1,5 +1,5 @@
-#ifndef MALCOLM_DATA
-#define MALCOLM_DATA
+#ifndef MALCOLM_NETWORK
+#define MALCOLM_NETWORK
 
 #include <arpa/inet.h>
 #include <signal.h>

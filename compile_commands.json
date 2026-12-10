@@ -1,24 +1,5 @@
 [
   {
-    "file": "src/data.c",
-    "arguments": [
-      "/usr/bin/cc",
-      "-Wall",
-      "-Wextra",
-      "-Werror",
-      "-Iinc",
-      "-Ilibft",
-      "-MMD",
-      "-MP",
-      "-c",
-      "src/data.c",
-      "-o",
-      "build/data.o"
-    ],
-    "directory": "/home/henri/Projects/42/ft_malcolm",
-    "output": "build/data.o"
-  },
-  {
     "file": "src/main.c",
     "arguments": [
       "/usr/bin/cc",
@@ -36,6 +17,25 @@
     ],
     "directory": "/home/henri/Projects/42/ft_malcolm",
     "output": "build/main.o"
+  },
+  {
+    "file": "src/network.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Iinc",
+      "-Ilibft",
+      "-MMD",
+      "-MP",
+      "-c",
+      "src/network.c",
+      "-o",
+      "build/network.o"
+    ],
+    "directory": "/home/henri/Projects/42/ft_malcolm",
+    "output": "build/network.o"
   },
   {
     "file": "src/utils.c",
