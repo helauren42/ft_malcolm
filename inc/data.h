@@ -3,13 +3,17 @@
 #include <arpa/inet.h>
 #include <stdbool.h>
 
-typedef struct s_adresses {
-  char *source_ip;
-  char *source_mac;
-  char *target_ip;
-  char *target_mac;
+typedef struct s_addresses {
+  const char *source_ip_str;
+  const char *source_mac_str;
+  const char *target_ip_str;
+  const char *target_mac_str;
+  struct in_addr source_ip;
+  struct in_addr target_ip;
+  uint8_t source_mac[6];
+  uint8_t target_mac[6];
 } t_addresses;
 
-bool validParamAdresses(t_addresses addr);
+bool parseAddresses(t_addresses *addr);
 
 #endif

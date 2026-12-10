@@ -9,8 +9,8 @@ int main(int ac, char **av) {
            "target_mac");
     return EXIT_FAILURE;
   }
-  t_addresses addresses = {av[1], av[2], av[3], av[4]};
-  validParamAdresses(addresses);
+  t_addresses addresses = {av[1], av[2], av[3], av[4], {}, {}, {}, {}};
+  parseAddresses(&addresses);
 
   return EXIT_SUCCESS;
 }
