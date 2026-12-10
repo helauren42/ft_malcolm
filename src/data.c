@@ -1,5 +1,6 @@
 #include "data.h"
 #include "libft.h"
+#include "utils.h"
 #include <netinet/in.h>
 #include <stdint.h>
 #include <stdio.h>
@@ -11,21 +12,6 @@ bool wrongParameter(char *param_name) {
 
 bool isValidIp(const char *str, struct in_addr *addr) {
   return inet_pton(AF_INET, str, addr) == 1;
-}
-
-int toHex(const char c) {
-  int retract = 0;
-  bool isDigit = false;
-  if (ft_isdigit(c)) {
-    retract = 48;
-    isDigit = true;
-  } else if (c >= 'a' && c <= 'f')
-    retract = 'a';
-  else if (c >= 'A' && c <= 'F')
-    retract = 'A';
-  else
-    return -1;
-  return c - retract + (isDigit ? 0 : 10);
 }
 
 bool isValidMac(const char *str, uint8_t mac[6]) {

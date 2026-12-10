@@ -17,3 +17,18 @@ bool isNum(const char *str) {
   }
   return true;
 }
+
+int toHex(const char c) {
+  int retract = 0;
+  bool isDigit = false;
+  if (ft_isdigit(c)) {
+    retract = 48;
+    isDigit = true;
+  } else if (c >= 'a' && c <= 'f')
+    retract = 'a';
+  else if (c >= 'A' && c <= 'F')
+    retract = 'A';
+  else
+    return -1;
+  return c - retract + (isDigit ? 0 : 10);
+}
