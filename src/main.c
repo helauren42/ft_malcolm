@@ -3,6 +3,8 @@
 #include <stdlib.h>
 #include <unistd.h>
 
+t_data glob;
+
 int main(int ac, char **av) {
   (void)av;
   if (getuid() != 0) {

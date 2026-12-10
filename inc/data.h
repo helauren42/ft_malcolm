@@ -1,4 +1,5 @@
 #ifndef MALCOLM_DATA
+#define MALCOLM_DATA
 
 #include <arpa/inet.h>
 #include <stdbool.h>
@@ -19,7 +20,7 @@ typedef struct s_data {
   bool running;
 } t_data;
 
-t_data glob;
+extern t_data glob;
 
 bool parseAddresses(t_addresses *addr);
 
