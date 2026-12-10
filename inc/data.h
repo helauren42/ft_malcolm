@@ -14,6 +14,13 @@ typedef struct s_addresses {
   uint8_t target_mac[6];
 } t_addresses;
 
+typedef struct s_data {
+  t_addresses addresses;
+  bool running;
+} t_data;
+
+t_data glob;
+
 bool parseAddresses(t_addresses *addr);
 
 #endif
