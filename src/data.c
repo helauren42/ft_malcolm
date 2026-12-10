@@ -5,7 +5,7 @@
 #include <stdio.h>
 
 bool wrongParameter(char *param_name) {
-  printf("Error (wrong parameter): %s\n", param_name);
+  fprintf(stderr, "Error (wrong parameter): %s\n", param_name);
   return false;
 }
 
