@@ -2,6 +2,7 @@
 #define MALCOLM_DATA
 
 #include <arpa/inet.h>
+#include <signal.h>
 #include <stdbool.h>
 
 typedef struct s_addresses {
@@ -17,7 +18,7 @@ typedef struct s_addresses {
 
 typedef struct s_data {
   t_addresses addresses;
-  bool running;
+  volatile sig_atomic_t running;
 } t_data;
 
 extern t_data glob;

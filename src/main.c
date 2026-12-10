@@ -21,7 +21,8 @@ int main(int ac, char **av) {
   }
   t_addresses addresses = {av[1], av[2], av[3], av[4], {}, {}, {}, {}};
   if (!parseAddresses(&addresses))
-    return EXIT_FAILURE;
+    return EX_DATAERR;
   glob.addresses = addresses;
+  glob.running = true;
   return EXIT_SUCCESS;
 }
